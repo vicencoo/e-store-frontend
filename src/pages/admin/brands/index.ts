@@ -1,0 +1,1 @@
+export { ManageBrands } from './ManageBrands';

@@ -1,0 +1,1 @@
+export { FloatingProductIcons } from './FloatingProductIcons';
